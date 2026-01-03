@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script defer src="../assets/js/darkmode.js"></script>
+  <script defer src="../assets/js/gallery.js"></script>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">My Travel Journal</div>
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <button id="mode-toggle">☀️</button>
+  </nav>
+</header>
+
+<section class="page-header">
+  <h1>Photo Gallery</h1>
+</section>
+
+<section id="gallery-grid" class="gallery-grid"></section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+  <span id="lightbox-close">&times;</span>
+  <img id="lightbox-img">
+  <p id="lightbox-caption"></p>
+</div>
+
+<footer>
+  <p>© 2025 My Travel Journal</p>
+</footer>
+
+</body>
+</html>

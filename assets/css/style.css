@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;800&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --subtext: #555;
+  --accent: #0077ff;
+  --card-bg: #f4f4f4;
+}
+
+body.dark {
+  --bg: #0f0f0f;
+  --text: #f5f5f5;
+  --subtext: #bbbbbb;
+  --card-bg: #1a1a1a;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  font-weight: 600;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text);
+}
+
+#mode-toggle {
+  margin-left: 20px;
+  padding: 6px 10px;
+}
+
+.hero {
+  position: relative;
+}
+
+.hero-img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  color: white;
+  text-shadow: 0 3px 10px black;
+}
+
+.hero-text h1 {
+  font-family: 'Playfair Display';
+  font-size: 50px;
+}
+
+.latest-posts {
+  padding: 40px;
+}
+
+.post-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.post-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 12px;
+  transition: 0.2s;
+}
+
+.post-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.post-card:hover {
+  transform: scale(1.02);
+}
+
+.gallery-grid {
+  padding: 20px;
+  column-count: 3;
+  column-gap: 10px;
+}
+
+.gallery-item {
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  top:0; left:0;
+  width: 100%;
+  height:100%;
+  background: rgba(0,0,0,0.8);
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.lightbox img {
+  max-width:80%;
+  border-radius:10px;
+}
+
+.lightbox p {
+  color:white;
+  margin-top:10px;
+}
+
+#reading-progress {
+  height: 4px;
+  background: var(--accent);
+  width: 0%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.post-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 30px;
+}
+
+.post-cover {
+  width: 100%;
+  border-radius: 10px;
+}
+
+h1 {
+  font-family: 'Playfair Display';
+}
+
+footer {
+  padding: 30px;
+  text-align:center;
+  font-size:14px;
+  color: var(--subtext);
+}

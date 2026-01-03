@@ -1,0 +1,17 @@
+[
+  {
+    "src": "g1.jpg",
+    "caption": "Golden hour on the Bali coast",
+    "location": "Bali"
+  },
+  {
+    "src": "g2.jpg",
+    "caption": "Kyoto streets after rain",
+    "location": "Japan"
+  },
+  {
+    "src": "g3.jpg",
+    "caption": "Swiss Alps sunrise",
+    "location": "Switzerland"
+  }
+]
